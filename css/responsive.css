@@ -1,0 +1,26 @@
+/* ================ for mobile device responsive start here   ==================== */
+@media(min-width:320px)and (max-width:575px){
+    .welcome_part_start{
+        width: 381px;
+        height: 573px;
+    }
+    .welcomconternt p{
+        display: none;
+    }
+    input{
+        width: 302px;
+        height: 42px;
+    }
+    .sign_up a{
+        padding: 11px 123px;
+    }
+    .continue_part_start{
+        width: 301px ;
+        height: 48px;
+    }
+    .last_etxt p{
+        font-size: 8px;
+    }
+
+}
+/* ================ for mobile device responsive start here   ==================== */
